@@ -39,6 +39,18 @@ Financial analysis project focused on the environmental industry, showcasing bus
 
 [View Project](https://github.com/mayrachele12-glitch/environmental-industry-financial-analysis)
 
+### Callaghan Brothers Circus Database Design
+
+Relational database design project using an ERD to model venues, bookings, shows, acts, and performers.
+
+[View Project](https://github.com/mayrachele12-glitch/callaghan-circus-database)
+
+### Northwind SQL Analysis
+
+PostgreSQL project exploring a sample business database with customers, orders, products, suppliers, and related entities.
+
+[View Project](https://github.com/mayrachele12-glitch/northwind-sql-analysis)
+
 ## 🤝 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/rachele-m-792045282/)
