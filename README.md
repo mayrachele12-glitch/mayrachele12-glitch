@@ -22,17 +22,24 @@ I'm especially interested in Revenue Operations, Business Analysis, Financial An
 ## 📊 Featured Projects
 
 ### Residential Property Value Analysis
+
 Python-based analysis exploring housing and neighborhood characteristics and their relationship to residential property values.
 
 [View Project](https://github.com/mayrachele12-glitch/residential-property-value-analysis)
 
 ### Dental Office Business Reporting Solution
+
 PostgreSQL database design and SQL reporting project focused on financial, clinical, scheduling, and operational insights.
 
 [View Project](https://github.com/mayrachele12-glitch/dental-office-business-reporting)
+
+### Environmental Industry Financial Analysis
+
+Financial analysis project focused on the environmental industry, showcasing business and financial analysis skills.
+
+[View Project](https://github.com/mayrachele12-glitch/environmental-industry-financial-analysis)
 
 ## 🤝 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/rachele-m-792045282/)
 - [GitHub](https://github.com/mayrachele12-glitch)
-
